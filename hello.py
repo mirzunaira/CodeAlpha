@@ -1,1 +1,1 @@
-print("Hello your majesty👑!")
+print("Hello your majesty!")
